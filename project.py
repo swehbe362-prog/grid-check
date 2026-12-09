@@ -4,7 +4,7 @@ Course:      CS 230
 Data:        Global Power Plant Database (World Resources Institute), filtered to
              six countries: Brazil, Canada, France, Germany, India, United Kingdom
              (11,323 plants, file: power_plants_6_countries.csv)
-URL:         [paste your Streamlit Community Cloud URL here after deploying]
+URL:         https://grid-check-sammy.streamlit.app/
  
 Description:
     "Grid Check" is an interactive data story for an energy-policy analyst who
